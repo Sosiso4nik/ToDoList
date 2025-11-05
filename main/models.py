@@ -5,7 +5,7 @@ class Task(models.Model):
     
     name = models.CharField(max_length=50)
     slug = models.SlugField(amx_value=50, unique=True)
-    description = models.TextField()
+    description = models.TextField(max_length=150)
     update = models.DateTimeField(auto_created=True)
     end_date = models.DateTimeField()
     
